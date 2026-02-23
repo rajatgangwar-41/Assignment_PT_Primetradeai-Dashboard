@@ -7,7 +7,7 @@
   "variable": [
     {
       "key": "baseUrl",
-      "value": "http://localhost:5000/api",
+      "value": "https://assignment-pt-primetradeai-dashboard.onrender.com/api",
       "type": "string"
     },
     {
