@@ -62,10 +62,8 @@ Visit `http://localhost:3000` 🎉
 ## 📚 Documentation
 
 - **README.md** - Setup and features
-- **DEPLOYMENT.md** - Deployment guide
 - **SCALING_NOTES.md** - Production scaling strategy
 - **Postman_Collection.json** - API documentation
-- **PROJECT_SUMMARY.md** - Project overview
 
 ## 🎯 Key Features
 
